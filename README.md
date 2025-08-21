@@ -30,8 +30,6 @@ The **EduMatrix Virtual Classroom** platform offers a comprehensive solution for
 - [Features](#features)  
 - [Project Structure](#project-structure)  
 - [Setup Instructions](#setup-instructions)  
-- [Contributing](#contributing)  
-- [License](#license)
 
 ---
 
@@ -156,47 +154,5 @@ npm run dev
 
 - **Frontend (User)**: [http://localhost:5173](http://localhost:5173)  
 - **Admin Panel**: [http://localhost:5174](http://localhost:5174)  
-
----
-
-## 🤝 **Contributing**
-
-We welcome contributions to improve EduMatrix! 🛠️
-
-### Steps to Contribute
-
-1. **Fork the repository** and clone it to your local machine.  
-2. **Create a new branch** for your feature or bug fix:  
-   ```bash
-   git checkout -b feature/new-feature
-   ```  
-3. **Commit your changes** with a clear message:  
-   ```bash
-   git commit -m "Added a new feature for admin management"
-   ```  
-4. **Push to your fork** and open a **pull request**:  
-   ```bash
-   git push origin feature/new-feature
-   ```  
-
----
-
-## 💡 **Development Guidelines**
-
-- Ensure **code consistency** using **ESLint** and **Prettier**.  
-- Write **clear and concise commit messages**.  
-- **Test your changes** before submitting a pull request.  
-
----
-
-## 📜 **License**
-
-This project is licensed under the **Apache License 2.0**. See the [LICENSE](LICENSE) file for more details.
-
----
-
-## 🎉 **Let’s Make Virtual Learning Accessible for All!**
-
-Thank you for contributing to EduMatrix Virtual Classroom! Together, we can revolutionize the way education is delivered. 🚀
 
 ---
